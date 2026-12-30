@@ -1,0 +1,11 @@
+# Provider/module cache, re-created by `terraform init`
+.terraform/
+# State: every resource's details, may contain secrets
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+# Logs from nohup runs
+*.log
+# Variable files often hold secrets
+*.tfvars
+*.tfvars.json
